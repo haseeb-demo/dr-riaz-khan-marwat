@@ -1,0 +1,185 @@
+{
+  "longitude": 73.08433649999999,
+  "input_id": "1fb29e24-c04e-4eef-accf-5ee2da625595",
+  "link": "https://www.google.com/maps/place/Dr+Riaz+Khan+Marwat/data=!4m7!3m6!1s0x38dfbf5520537bf9:0xebc47891e6d3ac8a!8m2!3d33.717072!4d73.0843365!16s%2Fg%2F11fj2qsm4d!19sChIJ-XtTIFW_3zgRiqzT5pF4xOs?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "16988836262386576522",
+  "title": "Dr Riaz Khan Marwat",
+  "categories": [
+    "Dermatologist"
+  ],
+  "category": "Dermatologist",
+  "address": "P38M+RPG Dr Riaz Khan Marwat, Unnamed Road, G-6 Markaz G 6 Markaz G-6, Islamabad, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "7–8:30 PM"
+    ],
+    "Monday": [
+      "7–8:30 PM"
+    ],
+    "Saturday": [
+      "7–8:30 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "7–8:30 PM"
+    ],
+    "Tuesday": [
+      "7–8:30 PM"
+    ],
+    "Wednesday": [
+      "7–8:30 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 315 2135791",
+  "plus_code": "",
+  "review_count": 19,
+  "review_rating": 4.2,
+  "reviews_per_rating": {
+    "1": 3,
+    "2": 0,
+    "3": 1,
+    "4": 1,
+    "5": 14
+  },
+  "latitude": 33.717072,
+  "longtitude": 73.08433649999999,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi7VJqbvhoYObE5a0RUwtnGacmgkyUHznvX-9W0d2pA9xWCU-o35UweK1j6-8KA24f-IWPf3hTu_HgoPAWTte8HLs1PeXuZ3d6_qJz1c-W_NcMK8CHVBDtIBXQZKUaNQ4pwquXy=w408-h839-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x38dfbf5520537bf9:0xebc47891e6d3ac8a",
+  "street_view_url": "",
+  "place_id": "ChIJ-XtTIFW_3zgRiqzT5pF4xOs",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "",
+    "name": "Dr Riaz Khan Marwat (Owner)",
+    "link": ""
+  },
+  "complete_address": {
+    "borough": "G-6 Markaz G 6 Markaz G-6",
+    "street": "P38M+RPG, Unnamed Road",
+    "city": "Islamabad",
+    "postal_code": "",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Sherry Khan",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjX0tce3SP1jLrhVEW3Vfv6SG197Jo2HtWDLVfSkHcEDNZ2RtV44=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "One of the most qualified dermatologist in islamabad with best diagnostic and management skills.\nHighly recommended for any type of skin/hair/nail issues.\nHe not only treats the patient but also educate the concerned one about the complete detail of the disease and its outcome",
+      "Images": null,
+      "When": "5 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURTN3BXUDBRRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/117340645628819240636/reviews?hl=en-US",
+      "posted_at_unix_micros": 1609015050032939,
+      "updated_at_unix_micros": 1609015155588356,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "One of the most qualified dermatologist in islamabad with best diagnostic and management skills.\nHighly recommended for any type of skin/hair/nail issues.\nHe not only treats the patient but also educate the concerned one about the complete detail of the disease and its outcome",
+      "text_translated": "",
+      "published_at": "2020-12-26T20:37:30.032939Z"
+    },
+    {
+      "Name": "ALI HAIDER REHMAN",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjW_mBwed5uzgZEs5x9d5xjq2o7Q5JiCXVaWomKzdH_p6N8pHPjC=s120-c-rp-mo-ba12-br100",
+      "Rating": 1,
+      "Description": "Worst Experience!\nDuaon pay chal raha hai yeh clinic.\nThe receptionist can't even speak properly because of language barrier, took our appointment a day earlier and then forgot to enlist it and when we pressed him he said ham to appointment wala kam he nai karty jo aa jay dekh lety hen. Then we waited 2 hours for \"Doctor sahab\" to come and blessed us with his egoistic attitude.",
+      "Images": null,
+      "When": "3 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURKaXZ1SERnEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/107160124142523665444/reviews?hl=en-US",
+      "posted_at_unix_micros": 1689348150503975,
+      "updated_at_unix_micros": 1689348150503975,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Worst Experience!\nDuaon pay chal raha hai yeh clinic.\nThe receptionist can't even speak properly because of language barrier, took our appointment a day earlier and then forgot to enlist it and when we pressed him he said ham to appointment wala kam he nai karty jo aa jay dekh lety hen. Then we waited 2 hours for \"Doctor sahab\" to come and blessed us with his egoistic attitude.",
+      "text_translated": "",
+      "published_at": "2023-07-14T15:22:30.503975Z"
+    },
+    {
+      "Name": "Pak Man",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXLvGJhUx3EpfAqMFjfYW28tpwL23B_AJgTvRQ5Gm0pCQlxa-h5=s120-c-rp-mo-ba12-br100",
+      "Rating": 4,
+      "Description": "Very good dermatologist. Knowledgable. Clinic is in G-6 markaz , Melody Market. Timings are 6:30 upto 8:30 pm. Its better to reach early to get your turn quickly.",
+      "Images": null,
+      "When": "7 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNNMzlmSW5RRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 4,
+      "author_url": "https://www.google.com/maps/contrib/113551727115523785600/reviews?hl=en-US",
+      "posted_at_unix_micros": 1576077727559602,
+      "updated_at_unix_micros": 1576077727559602,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Very good dermatologist. Knowledgable. Clinic is in G-6 markaz , Melody Market. Timings are 6:30 upto 8:30 pm. Its better to reach early to get your turn quickly.",
+      "text_translated": "",
+      "published_at": "2019-12-11T15:22:07.559602Z"
+    },
+    {
+      "Name": "ahsan khan",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjWhPPL-DgMH2KRxwtK_MKXQqSzSu7N_DgKU5HUzFgfjqg3MOB0=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "I very much appreciate everything you have done for my father Fareed Ullah Khan! You list, you speak with such a gentle voice, you act with skill and wisdom. You put us at ease and I am very blessed to have you as my doctor. Thank you very much for everything.",
+      "Images": null,
+      "When": "4 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURXN05pLUtBEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/105389902769931881434/reviews?hl=en-US",
+      "posted_at_unix_micros": 1647527615838836,
+      "updated_at_unix_micros": 1647527615838836,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I very much appreciate everything you have done for my father Fareed Ullah Khan! You list, you speak with such a gentle voice, you act with skill and wisdom. You put us at ease and I am very blessed to have you as my doctor. Thank you very much for everything.",
+      "text_translated": "",
+      "published_at": "2022-03-17T14:33:35.838836Z"
+    },
+    {
+      "Name": "Usman Haider",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjU4VEqxV2OIoiqUKPgNvYFVP7-AAQs-diWcamR-ILs55-IOLkZm=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "Not one of the but the ultimate best dermatologist in twin cities. Very humble person. Never misses a diagnosis",
+      "Images": null,
+      "When": "5 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUN5bHJUdFp3EAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/113930416931426792482/reviews?hl=en-US",
+      "posted_at_unix_micros": 1611896060913987,
+      "updated_at_unix_micros": 1611896060913987,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Not one of the but the ultimate best dermatologist in twin cities. Very humble person. Never misses a diagnosis",
+      "text_translated": "",
+      "published_at": "2021-01-29T04:54:20.913987Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
